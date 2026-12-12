@@ -756,18 +756,6 @@
         "videos": 1178
     },
     {
-        "timestamp": "2026-12-04T16:41:40-03:00",
-        "suscriptores": 114000,
-        "visualizaciones": 14154433,
-        "videos": 1178
-    },
-    {
-        "timestamp": "2026-12-04T23:24:30-03:00",
-        "suscriptores": 114000,
-        "visualizaciones": 14154433,
-        "videos": 1178
-    },
-    {
         "timestamp": "2026-12-05T08:49:46-03:00",
         "suscriptores": 114000,
         "visualizaciones": 14157679,
@@ -849,6 +837,12 @@
         "timestamp": "2026-12-11T07:10:29-03:00",
         "suscriptores": 114000,
         "visualizaciones": 14245405,
+        "videos": 1180
+    },
+    {
+        "timestamp": "2026-12-12T00:18:29-03:00",
+        "suscriptores": 114000,
+        "visualizaciones": 14248034,
         "videos": 1180
     }
 ]

@@ -888,12 +888,6 @@
         "videos": 1184
     },
     {
-        "timestamp": "2026-12-26T13:18:03-03:00",
-        "suscriptores": 114000,
-        "visualizaciones": 14352870,
-        "videos": 1184
-    },
-    {
         "timestamp": "2026-12-26T17:49:38-03:00",
         "suscriptores": 114000,
         "visualizaciones": 14352870,
@@ -1041,6 +1035,12 @@
         "timestamp": "2027-01-02T13:12:50-03:00",
         "suscriptores": 114000,
         "visualizaciones": 14387084,
+        "videos": 1183
+    },
+    {
+        "timestamp": "2027-01-02T17:42:48-03:00",
+        "suscriptores": 114000,
+        "visualizaciones": 14389562,
         "videos": 1183
     }
 ]
